@@ -1,3 +1,10 @@
+Android Guidelines
+----
+**static final constants** are used instead of **enums** because of the memory overhead of enums, as mentioned in [Android Official Documents] (https://developer.android.com/training/articles/memory.html#Overhead)
+```
+Enums often require more than twice as much memory as static constants. You should strictly avoid using enums on Android.
+```
+
 Codepoints
 ----
 Import the emojee files, for example People.java
